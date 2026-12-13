@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- שכבה 1: מסגרת בהירה חיצונית (אפקט תלת-ממד/ברק) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#80FF80"
+                android:endColor="#00802B" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+
+    <!-- שכבה 2: גוף הכפתור הפנימי (מוזז פנימה ב-2dp כדי לחשוף את המסגרת) -->
+    <item
+        android:top="2dp"
+        android:bottom="3dp"
+        android:left="2dp"
+        android:right="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#28D146"
+                android:endColor="#058A1E" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- שכבה 1: מסגרת אדומה-ורודה בהירה (אפקט הברק) -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#FF8A80"
+                android:endColor="#8E0000" />
+            <corners android:radius="18dp" />
+        </shape>
+    </item>
+
+    <!-- שכבה 2: גוף הכפתור האדום הפנימי -->
+    <item
+        android:top="2dp"
+        android:bottom="3dp"
+        android:left="2dp"
+        android:right="2dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="270"
+                android:startColor="#FF3B30"
+                android:endColor="#B71C1C" />
+            <corners android:radius="16dp" />
+        </shape>
+    </item>
+</layer-list>
