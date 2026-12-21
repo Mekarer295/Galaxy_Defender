@@ -1,4 +1,4 @@
-package com.dor.galaxy_defender.model;
+package com.dor.galaxy_defender.screens;
 
 
 
@@ -15,13 +15,13 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.dor.galaxy_defender.R;
-
+import com.dor.galaxy_defender.model.User;
 
 
 public class Register extends AppCompatActivity implements View.OnClickListener {
     EditText etUserName,etPassword,etEmail;
-    Button signin;
-    String Password,Username,Email;
+    Button signup;
+    String PasswordSignUp, UsernameSignUp, EmailSignUp;
 
 
     @Override
@@ -40,34 +40,37 @@ public class Register extends AppCompatActivity implements View.OnClickListener 
         etEmail=findViewById(R.id.et_Email);
 
 
-        signin=findViewById(R.id.Btn_signin);
-        signin.setOnClickListener(this);
+        signup =findViewById(R.id.Btn_signup);
+        signup.setOnClickListener(this);
 
     }
 
     @Override
     public void onClick(View v) {
-        if (v == signin) {
+        if (v == signup) {
 
 
-            Password = etPassword.getText().toString();
+            PasswordSignUp = etPassword.getText().toString();
 
-            Username = etUserName.getText().toString();
-            Email = etEmail.getText().toString();
-            if (!Password.isEmpty() && !Username.isEmpty()) {
-                User user1 = new User("", Password, Username, Email) {
+            UsernameSignUp = etUserName.getText().toString();
+            EmailSignUp = etEmail.getText().toString();
+            if (!PasswordSignUp.isEmpty() && !UsernameSignUp.isEmpty()) {
+                User user1 = new User("", PasswordSignUp, UsernameSignUp, EmailSignUp) {
 
                 };
                 Intent intent1 = new Intent(this, LogIn.class);
                 intent1.putExtra("User", user1.toString());
+                intent1.putExtra("Username", UsernameSignUp.toString());
+                intent1.putExtra("Password", PasswordSignUp.toString());
                 startActivity(intent1);
 
-            } else if (!Email.contains("@gmail.com")) {
+            } else if (!EmailSignUp.contains("@gmail.com")) {
                 Toast.makeText(this, "Email is not vailid", Toast.LENGTH_SHORT).show();
 
             } else {
                 Toast.makeText(this, "All fields must be filled", Toast.LENGTH_SHORT).show();
             }
+
 
         }
 

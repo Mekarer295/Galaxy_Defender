@@ -1,4 +1,4 @@
-package com.dor.galaxy_defender.model;
+package com.dor.galaxy_defender.views;
 
 
 
@@ -13,6 +13,9 @@ import android.view.SurfaceView;
 
 
 import com.dor.galaxy_defender.R;
+import com.dor.galaxy_defender.model.Asteroid;
+import com.dor.galaxy_defender.model.Laser;
+import com.dor.galaxy_defender.model.PlayerShip;
 
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -53,9 +56,9 @@ public class GameView extends SurfaceView  implements Runnable {
         this.random = new Random();
 
         // טעינת גרפיקה מתיקיית res/drawable
-        shipBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.c);
-        asteroidBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.c);
-        laserBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.c);
+        shipBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.coin);
+        asteroidBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.coin);
+        laserBitmap = BitmapFactory.decodeResource(getResources(), R.drawable.coin);
 
         player = new PlayerShip(screenWidth / 2f - shipBitmap.getWidth() / 2f,
                 screenHeight - shipBitmap.getHeight() - 250,

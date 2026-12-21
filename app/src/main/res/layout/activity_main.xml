@@ -6,7 +6,7 @@
     android:background="@drawable/galaxybackground"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    tools:context=".MainActivity">
+    tools:context=".screens.MainActivity">
 
 
     <Button
@@ -16,6 +16,7 @@
         android:layout_marginHorizontal="24dp"
         android:layout_marginTop="8dp"
         android:background="@drawable/btn_game_green"
+
         android:drawableStart="@drawable/ic_play"
         android:paddingStart="20dp"
         android:paddingEnd="36dp"
@@ -28,6 +29,9 @@
         android:textSize="20sp"
         android:textStyle="bold"
         app:backgroundTint="@null"
+        app:icon="@drawable/ic_play"
+        app:iconGravity="start"
+        app:iconSize="32dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.333"
@@ -54,6 +58,8 @@
         android:textSize="20sp"
         android:textStyle="bold"
         app:backgroundTint="@null"
+        app:icon="@drawable/ic_cart"
+        app:iconSize="32dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -79,6 +85,8 @@
         android:textSize="20sp"
         android:textStyle="bold"
         app:backgroundTint="@null"
+        app:icon="@drawable/ic_spaceship"
+        app:iconSize="32dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -106,6 +114,8 @@
 
         android:textStyle="bold"
         app:backgroundTint="@null"
+        app:icon="@drawable/ic_trophy"
+        app:iconSize="32dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.65"
@@ -132,6 +142,8 @@
         android:textSize="20sp"
         android:textStyle="bold"
         app:backgroundTint="@null"
+        app:icon="@drawable/ic_friends"
+        app:iconSize="32dp"
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
@@ -147,21 +159,22 @@
         app:layout_constraintStart_toStartOf="parent">
 
 
-
-            <ImageView
-                android:id="@+id/imageView2"
-                android:layout_width="65dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                app:srcCompat="@drawable/coin" />
+        <ImageView
+            android:id="@+id/imageView2"
+            android:layout_width="65dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            app:srcCompat="@drawable/currency_icon" />
 
         <TextView
             android:id="@+id/textView3"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:text="0"
             android:textAlignment="center"
-            android:text="0" />
+            android:textColor="@color/white"
+            android:textColorLink="@color/white" />
 
     </LinearLayout>
 
@@ -187,8 +200,10 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_weight="1"
+            android:text="0"
             android:textAlignment="center"
-            android:text="0" />
+            android:textColor="@color/white"
+            android:textColorLink="@color/white" />
 
     </LinearLayout>
 

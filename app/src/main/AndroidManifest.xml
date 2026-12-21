@@ -12,16 +12,16 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Galaxy_Defender">
         <activity
-            android:name=".model.Register"
+            android:name=".screens.Register"
             android:exported="false" />
         <activity
-            android:name=".model.LogIn"
+            android:name=".screens.LogIn"
             android:exported="false" />
         <activity
-            android:name=".Splash"
+            android:name=".screens.MainActivity"
             android:exported="false" />
         <activity
-            android:name=".MainActivity"
+            android:name=".screens.Splash"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
