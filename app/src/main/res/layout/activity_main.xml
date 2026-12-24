@@ -24,7 +24,7 @@
         android:shadowDx="1"
         android:shadowDy="2"
         android:shadowRadius="3"
-        android:text="התחל משחק"
+        android:text="Start Game"
         android:textColor="#FFFFFF"
         android:textSize="20sp"
         android:textStyle="bold"
@@ -53,7 +53,7 @@
         android:shadowDx="1"
         android:shadowDy="2"
         android:shadowRadius="3"
-        android:text=" חנות החלליות והשדרוגים"
+        android:text="Astroshop"
         android:textColor="#FFFFFF"
         android:textSize="20sp"
         android:textStyle="bold"
@@ -80,7 +80,7 @@
         android:shadowDx="1"
         android:shadowDy="2"
         android:shadowRadius="3"
-        android:text=" בחירת חלליות ואולמות   "
+        android:text="  Ships&amp;worlds"
         android:textColor="#FFFFFF"
         android:textSize="20sp"
         android:textStyle="bold"
@@ -108,7 +108,7 @@
         android:shadowDx="1"
         android:shadowDy="2"
         android:shadowRadius="3"
-        android:text=" טבלת דירוגים  "
+        android:text="Leaderboard"
         android:textColor="#FFFFFF"
         android:textSize="20sp"
 
@@ -137,7 +137,7 @@
         android:shadowDx="1"
         android:shadowDy="2"
         android:shadowRadius="3"
-        android:text=" חברים"
+        android:text=" Friends"
         android:textColor="#FFFFFF"
         android:textSize="20sp"
         android:textStyle="bold"
@@ -219,4 +219,12 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
         app:layout_constraintVertical_bias="0.938" />
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="287dp"
+        android:layout_height="261dp"
+        app:srcCompat="@drawable/logo_sqrt"
+        tools:layout_editor_absoluteX="51dp"
+        tools:layout_editor_absoluteY="-2dp" />
 </androidx.constraintlayout.widget.ConstraintLayout>

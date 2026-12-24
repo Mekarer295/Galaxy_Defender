@@ -7,6 +7,7 @@ import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
 import android.widget.EditText;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
@@ -22,6 +23,7 @@ public class Register extends AppCompatActivity implements View.OnClickListener 
     EditText etUserName,etPassword,etEmail;
     Button signup;
     String PasswordSignUp, UsernameSignUp, EmailSignUp;
+    TextView MoveToSignInPage;
 
 
     @Override
@@ -35,14 +37,31 @@ public class Register extends AppCompatActivity implements View.OnClickListener 
             return insets;
         });
 
+MoveToSignInPage=findViewById(R.id.SignInPage);
+
+        signup.setOnClickListener(this);
+        MoveToSignInPage.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+
+                        Intent IntentSignUp=new Intent(Register.this, LogIn.class);
+                        startActivity(IntentSignUp);
+
+
+            }
+        });
+
+    }
+
+    private void initviews()
+    {
+
         etUserName=findViewById(R.id.et_Username);
         etPassword=findViewById(R.id.et_Password);
         etEmail=findViewById(R.id.et_Email);
 
 
         signup =findViewById(R.id.Btn_signup);
-        signup.setOnClickListener(this);
-
     }
 
     @Override
@@ -59,7 +78,7 @@ public class Register extends AppCompatActivity implements View.OnClickListener 
 
                 };
                 Intent intent1 = new Intent(this, LogIn.class);
-                intent1.putExtra("User", user1.toString());
+
                 intent1.putExtra("Username", UsernameSignUp.toString());
                 intent1.putExtra("Password", PasswordSignUp.toString());
                 startActivity(intent1);

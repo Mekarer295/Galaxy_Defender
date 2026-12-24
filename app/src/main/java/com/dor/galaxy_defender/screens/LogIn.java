@@ -33,7 +33,7 @@ public class LogIn extends AppCompatActivity implements View.OnClickListener {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
-        SignupPage=findViewById(R.id.SignupPage);
+        SignupPage=findViewById(R.id.SignInPage);
         SignupPage.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
@@ -45,7 +45,6 @@ public class LogIn extends AppCompatActivity implements View.OnClickListener {
         MoveToMain.setOnClickListener(this);
         etPasswordLogIn =findViewById(R.id.et_Password);
         etUsernameLogIn =findViewById(R.id.et_Username);
-
     }
 
     @Override
@@ -57,13 +56,16 @@ public class LogIn extends AppCompatActivity implements View.OnClickListener {
             username= etUsernameLogIn.getText().toString();
 
 
-            if (!passwordLogIn.isEmpty() && !username.isEmpty()) {
+            if (passwordLogIn.isEmpty() )
+            {
 
 
-                };
 
-            else if(passwordLogIn.equals(passwordSignUp)) {
-                Toast.makeText(this, "All fields must be filled", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Enter the password", Toast.LENGTH_SHORT).show();
+            }
+            else if(username.isEmpty())
+            {
+                Toast.makeText(this, "Enter the username", Toast.LENGTH_SHORT).show();
             }
 
         }

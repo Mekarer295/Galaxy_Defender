@@ -107,7 +107,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
-            android:text="Dont have an acoount?"
+            android:text="Don't have an acoount?"
             android:textColor="@color/white" />
 
         <TextView
@@ -118,7 +118,7 @@
             android:text="   " />
 
         <TextView
-            android:id="@+id/SignupPage"
+            android:id="@+id/SignInPage"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_weight="1"
